@@ -46,7 +46,7 @@ export default function ResumePage() {
 
           <div className="flex flex-wrap gap-x-8 gap-y-1 pt-1 text-sm text-muted-foreground font-light print:text-zinc-600">
             <span>basnetnavraj4@gmail.com</span>
-            <span>+977 9864726814</span>
+            <span>+977 986*******</span>
             <span>Nepalgunj, Nepal</span>
           </div>
         </div>
