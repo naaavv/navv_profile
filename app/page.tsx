@@ -388,7 +388,7 @@ export default function Portfolio() {
 
               <div className="space-y-1.5 text-sm text-muted-foreground font-light">
                 <p>basnetnavraj4@gmail.com</p>
-                <p>+977 9864726814</p>
+                <p>+977 9*******</p>
                 <p>Nepalgunj, Nepal</p>
               </div>
 
