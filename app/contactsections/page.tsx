@@ -145,8 +145,8 @@ export default function ContactSectionPage() {
 
         {/* Contact details footer */}
         <div className="mt-12 pt-8 border-t border-[#2A2A2A] flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#8E8E93]">
-          <span className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5" /> basnetnavraj4@gmail.com</span>
-          <span className="flex items-center gap-1.5"><Phone className="w-3.5 h-3.5" /> +977 9864726814</span>
+          <span className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5" /> not avilable </span>
+          <span className="flex items-center gap-1.5"><Phone className="w-3.5 h-3.5" /> +977 98******</span>
           <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5" /> Nepalgunj, Nepal</span>
         </div>
 
